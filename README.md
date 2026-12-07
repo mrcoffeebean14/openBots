@@ -53,13 +53,13 @@ Give each bot a name, a role, instructions, a model and a set of tools. Each rep
 
 The details panel keeps a short summary of the bot, with the full editor one click away. Changes apply from the bot's next reply.
 
-**Create an agent by describing it (Agent Factory).** In **New bot**, write what you need in plain words ("a pricing analyst called Priya who compares study-abroad counselling fees in India and gives me a sourced table") and press **Draft it**. Every field fills in for you to review: name, role, instructions, model, tools, skills, starting memory, permission level and output format.
+**Build an agent by describing it (Agent Factory).** In **New bot**, Describe what you need in plain words ("a pricing analyst called Priya who compares study-abroad counselling fees in India and gives me a sourced table") and press **Draft it**. Every field fills in for you to review: name, role, instructions, model, tools, skills, starting memory, permission level and output format.
 
 The draft is checked in code:
-- only skills from the library;
-- a model from OpenBots's own list for the kind of work;
-- memory always on, and no browser or planning;
-- at most Controlled access.
+- Only skills from the library;
+- A model from OpenBots's own list for the kind of work;
+- Memory always on, and no browser or planning;
+- At most Controlled access.
 
 **Create** saves it, and you can chat with it straight away. Its starting memory is stamped "by: you · in: Agent Factory". The Chief of Staff can do the same with its `create_agent` tool when nobody on the team fits a task (those agents start on Ask first), and can put agents in a new room with `create_room`. In mock mode, the draft comes from keyword rules and says so.
 
