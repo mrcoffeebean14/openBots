@@ -1,0 +1,35 @@
+# Render Blueprint for OpenBots (free web service). In Render: New → Blueprint → pick this repo.
+# Secrets are marked `sync: false`: Render asks for their values when you create the service,
+# and they never go in the repo. The databases are on Turso (free), because a free Render
+# service's disk is wiped whenever it restarts; see the README's "Deploy on Render" section.
+services:
+  - type: web
+    name: openbots
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm build
+    startCommand: pnpm start:public
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      # Sign-in: required on a public address.
+      - key: OPENBOTS_PASSWORD
+        sync: false
+      # Turso database (libsql://… URL and a token).
+      - key: OPENBOTS_DB_URL
+        sync: false
+      - key: OPENBOTS_DB_AUTH_TOKEN
+        sync: false
+      # Model providers and tools: set the ones you use.
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: COMPOSIO_API_KEY
+        sync: false
