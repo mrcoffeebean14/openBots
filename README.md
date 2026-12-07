@@ -41,13 +41,13 @@ _Ask, search, answer, remember. Scout searches the web with Tavily, answers with
 
 ## Overview
 
-OpenBots treats AI as a messaging app. Every contact in the sidebar is a bot with its own persona, its own open-source model, its own tools and its own memory. Talk to one bot directly, or put several in a room and let them split the work.
+OpenBots treats AI as a messaging agent. Every contact in the sidebar is a bot with its own persona and skills, its own open-source model, its own tools and its own memory. Talk to one bot directly, or put several in a room and let them split the work.
 
 **A starting point, not a hosted product.** You run the app and bring your own keys. It's early: the [Features](#features) section says what's included and what has been verified so far.
 
 ### Bots
 
-Give each bot a name, a role, instructions, a model and a set of tools. Each reply shows its tokens and cost.
+Give each bot a name, a role, instructions, a model and a set of tools, hence you can make an organization of your own. Each reply shows its tokens and cost.
 
 **Choose the model from the bot's Details.** **Change** opens a model sheet with three suggested picks (fastest, best all-rounder, strongest) and every model from the providers you have keys for (Google Gemini, Groq, OpenRouter and Nebius Token Factory), with search, context size, tool support and price. A new model applies from the bot's next reply, with no restart. **If the model fails** (rate limit, outage), the bot falls back to another provider that has a key, and the reply shows which model answered.
 
